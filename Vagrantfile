@@ -15,7 +15,7 @@ etcd_version = 'v3.7.5'
 k9s_version = 'v0.60.0'
 # see https://github.com/kubernetes-sigs/krew/releases
 # renovate: datasource=github-releases depName=kubernetes-sigs/krew versioning=semver-coerced
-krew_version = 'v0.4.5'
+krew_version = 'v0.5.0'
 
 number_of_allinone_vm     = 3
 number_of_controlplane_vm = 0
